@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1",
+    "name": "Premium Wireless Headphones",
+    "price": 299,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop",
+    "description": "High-quality wireless headphones with noise cancellation and 40-hour battery life.",
+    "details": [
+      "Active Noise Cancellation",
+      "Bluetooth 5.0 Support",
+      "40-hour Battery Life",
+      "Soft Protein Earpads"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Minimalist Leather Watch",
+    "price": 150,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop",
+    "description": "Elegant leather strap watch with a minimalist dial, perfect for any formal occasion.",
+    "details": [
+      "Genuine Italian Leather",
+      "Water Resistant up to 30m",
+      "Sapphire Glass Dial",
+      "Japanese Quartz Movement"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Smart Fitness Tracker",
+    "price": 85,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&h=600&fit=crop",
+    "description": "Track your daily steps, heart rate, and sleep quality with this sleek smart band.",
+    "details": [
+      "Heart Rate Monitor",
+      "IP68 Waterproof",
+      "AMOLED Display",
+      "7-day Battery Life"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Professional DSLR Camera",
+    "price": 1200,
+    "category": "Photography",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&h=600&fit=crop",
+    "description": "Capture stunning photos and 4K videos with this high-resolution DSLR camera.",
+    "details": [
+      "24.2 MP Full-Frame Sensor",
+      "4K Video Recording",
+      "Dual Pixel Autofocus",
+      "Wi-Fi & Bluetooth Built-in"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Ergonomic Gaming Mouse",
+    "price": 60,
+    "category": "Gaming",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&h=600&fit=crop",
+    "description": "Ultra-responsive gaming mouse with RGB lighting and programmable buttons.",
+    "details": [
+      "16,000 DPI Optical Sensor",
+      "Programmable RGB Lighting",
+      "6 Programmable Buttons",
+      "Braided USB Cable"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Classic Denim Jacket",
+    "price": 75,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&h=600&fit=crop",
+    "description": "Timeless denim jacket made from premium cotton for a stylish and comfortable fit.",
+    "details": [
+      "100% Organic Cotton",
+      "Vintage Wash Finish",
+      "Durable Metal Buttons",
+      "Two Interior Pockets"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Portable Bluetooth Speaker",
+    "price": 45,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1608156639585-34a0a56ee6c9?w=600&h=600&fit=crop",
+    "description": "Compact and waterproof speaker with deep bass, ideal for outdoor trips.",
+    "details": [
+      "360 Degree Surround Sound",
+      "IPX7 Waterproof",
+      "Built-in Microphone",
+      "12-hour Playtime"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Mechanical Gaming Keyboard",
+    "price": 110,
+    "category": "Gaming",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=600&h=600&fit=crop",
+    "description": "Tactile mechanical switches with customizable backlighting for the best typing experience.",
+    "details": [
+      "Cherry MX Blue Switches",
+      "Full Anti-Ghosting",
+      "Aluminum Frame",
+      "Per-key RGB Customization"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Ultra Slim Laptop",
+    "price": 999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=600&fit=crop",
+    "description": "Powerful yet lightweight laptop with an all-day battery and stunning display.",
+    "details": [
+      "Intel Core i7 Processor",
+      "16GB RAM",
+      "512GB NVMe SSD",
+      "13.3-inch Retina Display"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Polarized Sunglasses",
+    "price": 120,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop",
+    "description": "Stylish polarized sunglasses that offer full UV protection and reduced glare.",
+    "details": [
+      "Polarized Lenses",
+      "UV400 Protection",
+      "Lightweight Carbon Frame",
+      "Scratch-Resistant Coating"
+    ]
+  }
+]
