@@ -1,8 +1,10 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# E-Commerce Frontend Project
+
+This is a modern responsive e-commerce frontend built with Next.js, Tailwind CSS, React Hook Form and React Query.
+
+---
 
 ## Getting Started
-
-First, run the development server:
 
 ```bash
 npm run dev
@@ -14,23 +16,68 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Checkout System
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- User Name, Email, Address Form
+- Form Validation using React Hook Form
+- Submit Order System
+- Success Alert + Form Reset
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+### Responsive Image Layout
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Desktop: 2 Small Images + 1 Large Featured Image
+- Mobile: Stacked Responsive Layout
+- Hover Zoom Animation
+- Gradient Overlay Text
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+### ⚡ Mutation (React Query)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Order Submit Simulation
+- Success Handling
+- Loading / Error Ready Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+### 📱 Fully Responsive Design
+
+- Mobile Friendly Layout
+- Tablet Optimized
+- Desktop Optimized
+
+---
+
+## 🛠 Tech Stack
+
+- React / Next.js
+- Tailwind CSS
+- React Hook Form
+- TanStack React Query
+- Next Image Optimization
+
+---
+
+## Implemented UI Sections
+
+✅ Checkout Page  
+✅ Product Image Showcase Section  
+✅ Responsive Layout System  
+✅ Form Validation  
+✅ Mutation Based Submit Flow
+
+---
+
+## Learning Concepts Used
+
+- Form Validation
+- Mutation vs Query Concept
+- Responsive Tailwind Layout
+- Flexbox Layout System
+- Image Optimization
+
+---

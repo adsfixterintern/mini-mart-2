@@ -15,7 +15,7 @@ const Footer = () => {
               href="/"
               className="text-2xl font-bold text-orange-500 tracking-tight"
             >
-              Swift<span className="text-white">Cart</span>
+              NexStep<span className="text-white"> Shop</span>
             </Link>
             <p className="text-sm leading-relaxed text-gray-400">
               lorem Lorem ipsum dolor sit, amet consectetur adipisicing elit.
