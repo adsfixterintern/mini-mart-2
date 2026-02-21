@@ -41,15 +41,17 @@ function FeaturedProducts() {
               height={200}
               alt={p.name}
             />
-            <h1 className="text-lg py-2">{p.name}</h1>
-            <div className="flex items-center justify-between ">
-              <Link
-                href={`/products/${p.id}`}
-                className="bg-orange-500 text-sm hover:bg-orange-600 text-white px-3 py-1 rounded-sm  transition shadow-lg flex items-center gap-2 group"
-              >
-                Details
-              </Link>
-              <p className="text-orange-500">Price:{p.price}</p>
+            <div className="px-3 ">
+              <h1 className="text-lg py-2">{p.name}</h1>
+              <div className="flex items-center justify-between ">
+                <Link
+                  href={`/products/${p.id}`}
+                  className="bg-orange-500 text-sm hover:bg-orange-600 text-white px-3 py-1 rounded-sm  transition shadow-lg flex items-center gap-2 group"
+                >
+                  Details
+                </Link>
+                <p className="text-orange-500">Price:{p.price}</p>
+              </div>
             </div>
           </div>
         ))}

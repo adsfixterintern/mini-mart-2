@@ -52,22 +52,58 @@ function ProductDetails() {
   if (error) return <p className="text-center py-20">Error loading product</p>;
 
   return (
+    // <div className="container mx-auto py-10 px-4">
+    //   <div className="grid md:grid-cols-2 gap-10">
+    //     {/* Image */}
+    //     <div className="w-full bg-gray-50 rounded-xl overflow-hidden flex items-center justify-center p-4">
+    //       <Image
+    //         src={data?.image}
+    //         width={500}
+    //         height={500}
+    //         alt={data?.name}
+    //         className="object-contain w-full h-auto max-h-[400px]"
+    //       />
+    //     </div>
+
+    //     {/* Info */}
+
+    //     <div>
+    //       <h1 className="text-4xl font-bold mb-2">{data?.name}</h1>
+    //       <p className="text-orange-500 font-semibold mb-4">{data?.category}</p>
+    //       <p className="text-2xl font-bold mb-6">৳ {data?.price}</p>
+
+    //       <p className="text-gray-600 mb-6 leading-relaxed">
+    //         {data?.description}
+    //       </p>
+
+    //       <button
+    //         onClick={() => handleAddToCart(data)}
+    //         className="bg-orange-500 hover:bg-orange-600 transition text-white px-8 py-3 rounded-lg font-bold shadow-lg"
+    //       >
+    //         Add To Cart
+    //       </button>
+    //     </div>
+    //   </div>
+    // </div>
     <div className="container mx-auto py-10 px-4">
-      <div className="grid md:grid-cols-2 gap-10">
+      <div className="grid md:grid-cols-2 gap-10 items-center">
         {/* Image */}
-        <div className="relative w-full h-[450px] bg-gray-50 rounded-xl overflow-hidden">
+        <div className="w-full bg-gray-50 rounded-xl overflow-hidden flex items-center justify-center p-6">
           <Image
             src={data?.image}
-            fill
+            width={400}
+            height={400}
             alt={data?.name}
-            className="object-contain p-4"
+            className="object-contain w-full h-auto max-h-[320px] md:max-h-[380px]"
           />
         </div>
 
         {/* Info */}
-        <div>
-          <h1 className="text-4xl font-bold mb-2">{data?.name}</h1>
+        <div className="flex flex-col justify-center">
+          <h1 className="text-3xl md:text-4xl font-bold mb-2">{data?.name}</h1>
+
           <p className="text-orange-500 font-semibold mb-4">{data?.category}</p>
+
           <p className="text-2xl font-bold mb-6">৳ {data?.price}</p>
 
           <p className="text-gray-600 mb-6 leading-relaxed">
@@ -76,7 +112,7 @@ function ProductDetails() {
 
           <button
             onClick={() => handleAddToCart(data)}
-            className="bg-orange-500 hover:bg-orange-600 transition text-white px-8 py-3 rounded-lg font-bold shadow-lg"
+            className="bg-orange-500 hover:bg-orange-600 transition text-white px-8 py-3 rounded-lg font-bold shadow-lg w-fit"
           >
             Add To Cart
           </button>

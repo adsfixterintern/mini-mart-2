@@ -1,10 +1,9 @@
-
-
 "use client";
 import { FaShoppingCart } from "react-icons/fa";
 import { useState, useContext } from "react";
 import Link from "next/link";
 import { CartContext } from "@/context/CartContext";
+import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,12 +12,12 @@ const Navbar = () => {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <nav className="bg-white shadow-md sticky top-0 z-50">
+    <nav className="bg-white dark:bg-gray-900 shadow-md sticky top-0 z-50 ">
       <div className="container mx-auto">
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
           {/* Logo */}
           <Link href="/" className="text-2xl font-bold text-orange-500">
-            NexStep <span className="text-gray-800">Shop</span>
+            NexStep <span className="text-gray-800 dark:text-gray-100">Shop</span>
           </Link>
 
           {/* Desktop Menu */}
@@ -41,11 +40,14 @@ const Navbar = () => {
                 href="/cart"
                 className="flex items-center hover:text-orange-600 relative"
               >
-               <FaShoppingCart />
+                <FaShoppingCart />
                 <span className="ml-1 bg-blue-100 text-orange-600 text-xs px-2 py-0.5 rounded-full">
                   {cart.length}
                 </span>
               </Link>
+            </li>
+            <li>
+              <ThemeToggle />
             </li>
           </ul>
 

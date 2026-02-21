@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -9,7 +8,7 @@ function Hero() {
     <div className="grid min-h-[50vh] grid-cols-1 md:grid-cols-2 items-center gap-10 container mx-auto px-4 py-10">
       {/* left text container  */}
       <div className="md:w-4/5">
-        <h1 className="leading-tight md:leading-[60px] text-3xl md:text-5xl font-bold text-gray-900">
+        <h1 className="leading-tight dark:text-gray-100  md:leading-[60px] text-3xl md:text-5xl font-bold text-gray-900">
           Shop Smart. Save More. <br /> Discover Trends You’ll Love. <br />{" "}
           <span className="text-orange-500">Quality Products</span> Delivered
           Fast.
